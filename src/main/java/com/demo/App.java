@@ -15,7 +15,7 @@ public class App {
 
     @GetMapping("/")
     public String home() {
-        return "Hello Vivek! Welcome to CloudWake DevOps Learning.";
+        return "Hello Vivek! Welcome to CloudWake DevOps Learning Day 22.";
     }
 
     @GetMapping("/version")
